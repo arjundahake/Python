@@ -1,5 +1,4 @@
 # Study Planner
-Video Demo: Private
 
 ## Description
 Study Planner is an offline command-line application for tracking study tasks. It is designed for a student who wants a simple list without an account, web service, or database server. The program can add a task with an optional due date, list tasks, mark a task as done, delete a task, and quit. A task is shown as open, overdue, or done. This makes it possible to see what still needs attention and whether its due date has passed.
